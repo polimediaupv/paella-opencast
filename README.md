@@ -1,3 +1,9 @@
+> [!IMPORTANT]
+> **This repository is no longer the official repository.**
+>
+> Development has moved. You are likely looking for the new official repository here: **[https://github.com/opencast/paella-opencast](https://github.com/opencast/paella-opencast)**
+
+
 # Paella Player For Opencast
 
 A comprehensive video player integration for Opencast, built on top of Paella Player 8. This monorepo contains packages and examples to integrate Paella Player with Opencast video management systems.
